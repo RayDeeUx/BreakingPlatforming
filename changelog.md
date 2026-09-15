@@ -1,4 +1,6 @@
 # BreakingPlatforming Changelog
+## v1.2.7
+- Minor refactors.
 ## v1.2.5 and v1.2.6
 - Port to GD 2.2081.
 ## v1.2.4

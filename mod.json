@@ -1,17 +1,17 @@
 {
-	"geode": "5.0.0-beta.2",
+	"geode": "5.10.1",
 	"gd": {
 		"mac": "2.2081",
 		"win": "2.2081",
 		"ios": "2.2081",
 		"android": "2.2081"
 	},
-	"version": "v1.2.6",
+	"version": "v1.2.7",
 	"id": "raydeeux.breakingplatforming",
 	"name": "BreakingPlatforming",
 	"developer": "RayDeeUx",
 	"description": "\"Platformer level creators hate this one simple trick!\"",
-	"repository": "https://github.com/RayDeeUx/BreakingPlatforming",
+	"repository": "https://codeberg.org/RayDeeUx/BreakingPlatforming",
 	"settings": {
 		"enabled": {
 			"name": "Enabled",
